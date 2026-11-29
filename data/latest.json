@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-11-29T14:57:47.524117+00:00",
+  "updated_at": "2026-11-29T22:03:33.298288+00:00",
   "property_id": "247520483",
   "summary_last_7_days": {
-    "activeUsers": 277,
-    "sessions": 352,
-    "screenPageViews": 602
+    "activeUsers": 283,
+    "sessions": 359,
+    "screenPageViews": 613
   },
   "summary_last_28_days": {
-    "activeUsers": 853,
-    "sessions": 1140,
-    "screenPageViews": 2351
+    "activeUsers": 859,
+    "sessions": 1147,
+    "screenPageViews": 2362
   },
   "daily_trend_28_days": [
     {
@@ -126,29 +126,29 @@
     },
     {
       "date": "20261129",
-      "activeUsers": 15
+      "activeUsers": 21
     }
   ],
   "top_pages_last_28_days": [
     {
       "page": "/",
-      "views": 542
+      "views": 547
     },
     {
       "page": "/btc-to-usdt",
-      "views": 298
+      "views": 299
     },
     {
       "page": "/signinapp",
-      "views": 189
+      "views": 190
     },
     {
       "page": "/account",
-      "views": 173
+      "views": 174
     },
     {
       "page": "/settings/general",
-      "views": 88
+      "views": 89
     }
   ],
   "top_locations_last_28_days": [
@@ -183,20 +183,20 @@
       "activeUsers": 19
     },
     {
-      "country": "Seychelles",
-      "city": "(not set)",
-      "activeUsers": 18
-    },
-    {
       "country": "Singapore",
       "city": "Singapore",
+      "activeUsers": 19
+    },
+    {
+      "country": "Seychelles",
+      "city": "(not set)",
       "activeUsers": 18
     }
   ],
   "device_breakdown_last_28_days": [
     {
       "device": "desktop",
-      "sessions": 906
+      "sessions": 913
     },
     {
       "device": "mobile",
@@ -206,7 +206,7 @@
   "traffic_sources_last_28_days": [
     {
       "channel": "Direct",
-      "sessions": 878
+      "sessions": 884
     },
     {
       "channel": "Organic Search",
@@ -214,7 +214,7 @@
     },
     {
       "channel": "Referral",
-      "sessions": 98
+      "sessions": 99
     },
     {
       "channel": "Unassigned",
