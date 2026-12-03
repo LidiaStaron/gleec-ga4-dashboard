@@ -1,21 +1,17 @@
 {
-  "updated_at": "2026-12-02T23:47:18.844118+00:00",
+  "updated_at": "2026-12-03T23:29:34.573530+00:00",
   "property_id": "247520483",
   "summary_last_7_days": {
-    "activeUsers": 254,
-    "sessions": 330,
-    "screenPageViews": 597
+    "activeUsers": 195,
+    "sessions": 264,
+    "screenPageViews": 504
   },
   "summary_last_28_days": {
-    "activeUsers": 790,
-    "sessions": 1077,
-    "screenPageViews": 2225
+    "activeUsers": 785,
+    "sessions": 1070,
+    "screenPageViews": 2141
   },
   "daily_trend_28_days": [
-    {
-      "date": "20261104",
-      "activeUsers": 29
-    },
     {
       "date": "20261105",
       "activeUsers": 48
@@ -126,25 +122,29 @@
     },
     {
       "date": "20261202",
-      "activeUsers": 31
+      "activeUsers": 33
+    },
+    {
+      "date": "20261203",
+      "activeUsers": 20
     }
   ],
   "top_pages_last_28_days": [
     {
       "page": "/",
-      "views": 538
+      "views": 472
     },
     {
       "page": "/btc-to-usdt",
-      "views": 298
+      "views": 293
     },
     {
       "page": "/signinapp",
-      "views": 201
+      "views": 202
     },
     {
       "page": "/account",
-      "views": 158
+      "views": 157
     },
     {
       "page": "/settings/general",
@@ -155,22 +155,17 @@
     {
       "country": "United States",
       "city": "North Charleston",
-      "activeUsers": 105
+      "activeUsers": 103
     },
     {
       "country": "United States",
       "city": "(not set)",
-      "activeUsers": 47
+      "activeUsers": 44
     },
     {
       "country": "United States",
       "city": "Ashburn",
-      "activeUsers": 23
-    },
-    {
-      "country": "United Kingdom",
-      "city": "London",
-      "activeUsers": 21
+      "activeUsers": 24
     },
     {
       "country": "Estonia",
@@ -178,9 +173,9 @@
       "activeUsers": 20
     },
     {
-      "country": "Germany",
-      "city": "(not set)",
-      "activeUsers": 18
+      "country": "United Kingdom",
+      "city": "London",
+      "activeUsers": 20
     },
     {
       "country": "Seychelles",
@@ -191,30 +186,35 @@
       "country": "Singapore",
       "city": "Singapore",
       "activeUsers": 18
+    },
+    {
+      "country": "Germany",
+      "city": "(not set)",
+      "activeUsers": 15
     }
   ],
   "device_breakdown_last_28_days": [
     {
       "device": "desktop",
-      "sessions": 853
+      "sessions": 855
     },
     {
       "device": "mobile",
-      "sessions": 233
+      "sessions": 224
     }
   ],
   "traffic_sources_last_28_days": [
     {
       "channel": "Direct",
-      "sessions": 835
+      "sessions": 840
     },
     {
       "channel": "Organic Search",
-      "sessions": 126
+      "sessions": 123
     },
     {
       "channel": "Referral",
-      "sessions": 96
+      "sessions": 87
     },
     {
       "channel": "Unassigned",
