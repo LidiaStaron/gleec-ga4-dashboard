@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-12-05T03:18:07.530875+00:00",
+  "updated_at": "2026-12-05T12:53:02.748588+00:00",
   "property_id": "247520483",
   "summary_last_7_days": {
-    "activeUsers": 216,
-    "sessions": 278,
-    "screenPageViews": 491
+    "activeUsers": 221,
+    "sessions": 283,
+    "screenPageViews": 496
   },
   "summary_last_28_days": {
-    "activeUsers": 785,
-    "sessions": 1065,
-    "screenPageViews": 2079
+    "activeUsers": 790,
+    "sessions": 1070,
+    "screenPageViews": 2084
   },
   "daily_trend_28_days": [
     {
@@ -126,13 +126,13 @@
     },
     {
       "date": "20261205",
-      "activeUsers": 2
+      "activeUsers": 7
     }
   ],
   "top_pages_last_28_days": [
     {
       "page": "/",
-      "views": 462
+      "views": 464
     },
     {
       "page": "/btc-to-usdt",
@@ -155,17 +155,22 @@
     {
       "country": "United States",
       "city": "North Charleston",
-      "activeUsers": 100
+      "activeUsers": 102
     },
     {
       "country": "United States",
       "city": "(not set)",
-      "activeUsers": 41
+      "activeUsers": 42
     },
     {
       "country": "Germany",
       "city": "(not set)",
-      "activeUsers": 24
+      "activeUsers": 27
+    },
+    {
+      "country": "United States",
+      "city": "Ashburn",
+      "activeUsers": 21
     },
     {
       "country": "Iran",
@@ -175,11 +180,6 @@
     {
       "country": "United Kingdom",
       "city": "London",
-      "activeUsers": 20
-    },
-    {
-      "country": "United States",
-      "city": "Ashburn",
       "activeUsers": 20
     },
     {
@@ -196,7 +196,7 @@
   "device_breakdown_last_28_days": [
     {
       "device": "desktop",
-      "sessions": 862
+      "sessions": 867
     },
     {
       "device": "mobile",
@@ -206,7 +206,7 @@
   "traffic_sources_last_28_days": [
     {
       "channel": "Direct",
-      "sessions": 840
+      "sessions": 845
     },
     {
       "channel": "Organic Search",
@@ -218,7 +218,7 @@
     },
     {
       "channel": "Unassigned",
-      "sessions": 10
+      "sessions": 9
     },
     {
       "channel": "AI Assistant",
