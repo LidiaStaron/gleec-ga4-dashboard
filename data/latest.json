@@ -1,21 +1,17 @@
 {
-  "updated_at": "2026-12-04T21:20:13.071441+00:00",
+  "updated_at": "2026-12-05T03:18:07.530875+00:00",
   "property_id": "247520483",
   "summary_last_7_days": {
-    "activeUsers": 222,
-    "sessions": 286,
-    "screenPageViews": 519
+    "activeUsers": 216,
+    "sessions": 278,
+    "screenPageViews": 491
   },
   "summary_last_28_days": {
-    "activeUsers": 794,
-    "sessions": 1078,
-    "screenPageViews": 2119
+    "activeUsers": 785,
+    "sessions": 1065,
+    "screenPageViews": 2079
   },
   "daily_trend_28_days": [
-    {
-      "date": "20261106",
-      "activeUsers": 25
-    },
     {
       "date": "20261107",
       "activeUsers": 38
@@ -126,46 +122,55 @@
     },
     {
       "date": "20261204",
-      "activeUsers": 44
+      "activeUsers": 57
+    },
+    {
+      "date": "20261205",
+      "activeUsers": 2
     }
   ],
   "top_pages_last_28_days": [
     {
       "page": "/",
-      "views": 465
+      "views": 462
     },
     {
       "page": "/btc-to-usdt",
-      "views": 293
+      "views": 289
     },
     {
       "page": "/signinapp",
-      "views": 196
+      "views": 187
     },
     {
       "page": "/account",
-      "views": 166
+      "views": 162
     },
     {
       "page": "/settings/general",
-      "views": 76
+      "views": 77
     }
   ],
   "top_locations_last_28_days": [
     {
       "country": "United States",
       "city": "North Charleston",
-      "activeUsers": 102
+      "activeUsers": 100
     },
     {
       "country": "United States",
       "city": "(not set)",
-      "activeUsers": 45
+      "activeUsers": 41
     },
     {
       "country": "Germany",
       "city": "(not set)",
       "activeUsers": 24
+    },
+    {
+      "country": "Iran",
+      "city": "Tehran",
+      "activeUsers": 20
     },
     {
       "country": "United Kingdom",
@@ -183,11 +188,6 @@
       "activeUsers": 19
     },
     {
-      "country": "Iran",
-      "city": "Tehran",
-      "activeUsers": 18
-    },
-    {
       "country": "Slovakia",
       "city": "Bratislava",
       "activeUsers": 11
@@ -196,29 +196,29 @@
   "device_breakdown_last_28_days": [
     {
       "device": "desktop",
-      "sessions": 870
+      "sessions": 862
     },
     {
       "device": "mobile",
-      "sessions": 218
+      "sessions": 212
     }
   ],
   "traffic_sources_last_28_days": [
     {
       "channel": "Direct",
-      "sessions": 846
+      "sessions": 840
     },
     {
       "channel": "Organic Search",
-      "sessions": 128
+      "sessions": 123
     },
     {
       "channel": "Referral",
-      "sessions": 86
+      "sessions": 84
     },
     {
       "channel": "Unassigned",
-      "sessions": 11
+      "sessions": 10
     },
     {
       "channel": "AI Assistant",
