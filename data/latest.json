@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-12-06T02:56:28.797888+00:00",
+  "updated_at": "2026-12-06T11:26:00.495727+00:00",
   "property_id": "247520483",
   "summary_last_7_days": {
-    "activeUsers": 215,
-    "sessions": 275,
-    "screenPageViews": 449
+    "activeUsers": 219,
+    "sessions": 280,
+    "screenPageViews": 454
   },
   "summary_last_28_days": {
-    "activeUsers": 772,
-    "sessions": 1050,
-    "screenPageViews": 2051
+    "activeUsers": 776,
+    "sessions": 1055,
+    "screenPageViews": 2056
   },
   "daily_trend_28_days": [
     {
@@ -123,16 +123,20 @@
     {
       "date": "20261205",
       "activeUsers": 25
+    },
+    {
+      "date": "20261206",
+      "activeUsers": 5
     }
   ],
   "top_pages_last_28_days": [
     {
       "page": "/",
-      "views": 465
+      "views": 466
     },
     {
       "page": "/btc-to-usdt",
-      "views": 287
+      "views": 288
     },
     {
       "page": "/signinapp",
@@ -156,7 +160,7 @@
     {
       "country": "United States",
       "city": "(not set)",
-      "activeUsers": 33
+      "activeUsers": 38
     },
     {
       "country": "Germany",
@@ -169,14 +173,14 @@
       "activeUsers": 20
     },
     {
-      "country": "United Kingdom",
-      "city": "London",
+      "country": "Singapore",
+      "city": "Singapore",
       "activeUsers": 20
     },
     {
-      "country": "Singapore",
-      "city": "Singapore",
-      "activeUsers": 19
+      "country": "United Kingdom",
+      "city": "London",
+      "activeUsers": 20
     },
     {
       "country": "United States",
@@ -192,17 +196,17 @@
   "device_breakdown_last_28_days": [
     {
       "device": "desktop",
-      "sessions": 849
+      "sessions": 853
     },
     {
       "device": "mobile",
-      "sessions": 209
+      "sessions": 210
     }
   ],
   "traffic_sources_last_28_days": [
     {
       "channel": "Direct",
-      "sessions": 824
+      "sessions": 829
     },
     {
       "channel": "Organic Search",
