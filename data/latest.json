@@ -1,21 +1,17 @@
 {
-  "updated_at": "2026-12-07T10:55:42.242981+00:00",
+  "updated_at": "2026-12-08T00:18:05.876780+00:00",
   "property_id": "247520483",
   "summary_last_7_days": {
-    "activeUsers": 229,
-    "sessions": 290,
-    "screenPageViews": 479
+    "activeUsers": 241,
+    "sessions": 302,
+    "screenPageViews": 512
   },
   "summary_last_28_days": {
-    "activeUsers": 805,
-    "sessions": 1086,
-    "screenPageViews": 2100
+    "activeUsers": 824,
+    "sessions": 1103,
+    "screenPageViews": 2083
   },
   "daily_trend_28_days": [
-    {
-      "date": "20261109",
-      "activeUsers": 25
-    },
     {
       "date": "20261110",
       "activeUsers": 33
@@ -126,29 +122,29 @@
     },
     {
       "date": "20261207",
-      "activeUsers": 23
+      "activeUsers": 65
     }
   ],
   "top_pages_last_28_days": [
     {
       "page": "/",
-      "views": 470
+      "views": 466
     },
     {
       "page": "/btc-to-usdt",
-      "views": 291
+      "views": 284
     },
     {
       "page": "/signinapp",
-      "views": 184
+      "views": 180
     },
     {
       "page": "/account",
-      "views": 162
+      "views": 160
     },
     {
       "page": "/settings/general",
-      "views": 81
+      "views": 79
     }
   ],
   "top_locations_last_28_days": [
@@ -160,16 +156,16 @@
     {
       "country": "United States",
       "city": "(not set)",
-      "activeUsers": 42
-    },
-    {
-      "country": "Germany",
-      "city": "(not set)",
-      "activeUsers": 26
+      "activeUsers": 40
     },
     {
       "country": "Iran",
       "city": "Tehran",
+      "activeUsers": 33
+    },
+    {
+      "country": "Germany",
+      "city": "(not set)",
       "activeUsers": 26
     },
     {
@@ -185,7 +181,7 @@
     {
       "country": "United States",
       "city": "Ashburn",
-      "activeUsers": 19
+      "activeUsers": 20
     },
     {
       "country": "United States",
@@ -196,37 +192,37 @@
   "device_breakdown_last_28_days": [
     {
       "device": "desktop",
-      "sessions": 878
+      "sessions": 898
     },
     {
       "device": "mobile",
-      "sessions": 216
+      "sessions": 213
     }
   ],
   "traffic_sources_last_28_days": [
     {
       "channel": "Direct",
-      "sessions": 858
+      "sessions": 874
     },
     {
       "channel": "Organic Search",
-      "sessions": 126
+      "sessions": 123
     },
     {
       "channel": "Referral",
-      "sessions": 85
+      "sessions": 86
     },
     {
       "channel": "AI Assistant",
-      "sessions": 8
+      "sessions": 10
     },
     {
       "channel": "Unassigned",
-      "sessions": 6
+      "sessions": 7
     },
     {
       "channel": "Organic Social",
-      "sessions": 5
+      "sessions": 4
     }
   ]
 }
