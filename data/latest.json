@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-12-08T11:35:32.386912+00:00",
+  "updated_at": "2026-12-08T23:00:16.693837+00:00",
   "property_id": "247520483",
   "summary_last_7_days": {
-    "activeUsers": 273,
-    "sessions": 339,
-    "screenPageViews": 573
+    "activeUsers": 309,
+    "sessions": 381,
+    "screenPageViews": 644
   },
   "summary_last_28_days": {
-    "activeUsers": 856,
-    "sessions": 1139,
-    "screenPageViews": 2144
+    "activeUsers": 891,
+    "sessions": 1180,
+    "screenPageViews": 2215
   },
   "daily_trend_28_days": [
     {
@@ -126,36 +126,36 @@
     },
     {
       "date": "20261208",
-      "activeUsers": 32
+      "activeUsers": 69
     }
   ],
   "top_pages_last_28_days": [
     {
       "page": "/",
-      "views": 491
+      "views": 495
     },
     {
       "page": "/btc-to-usdt",
-      "views": 290
+      "views": 300
     },
     {
       "page": "/signinapp",
-      "views": 187
+      "views": 188
     },
     {
       "page": "/account",
-      "views": 162
+      "views": 163
     },
     {
       "page": "/settings/general",
-      "views": 80
+      "views": 82
     }
   ],
   "top_locations_last_28_days": [
     {
       "country": "United States",
       "city": "North Charleston",
-      "activeUsers": 97
+      "activeUsers": 98
     },
     {
       "country": "United States",
@@ -165,11 +165,16 @@
     {
       "country": "Iran",
       "city": "Tehran",
-      "activeUsers": 33
+      "activeUsers": 37
     },
     {
       "country": "Germany",
       "city": "(not set)",
+      "activeUsers": 26
+    },
+    {
+      "country": "Singapore",
+      "city": "Singapore",
       "activeUsers": 26
     },
     {
@@ -178,14 +183,9 @@
       "activeUsers": 23
     },
     {
-      "country": "Singapore",
-      "city": "Singapore",
-      "activeUsers": 23
-    },
-    {
       "country": "United States",
       "city": "Ashburn",
-      "activeUsers": 21
+      "activeUsers": 23
     },
     {
       "country": "United Kingdom",
@@ -196,21 +196,21 @@
   "device_breakdown_last_28_days": [
     {
       "device": "desktop",
-      "sessions": 931
+      "sessions": 968
     },
     {
       "device": "mobile",
-      "sessions": 215
+      "sessions": 220
     }
   ],
   "traffic_sources_last_28_days": [
     {
       "channel": "Direct",
-      "sessions": 907
+      "sessions": 944
     },
     {
       "channel": "Organic Search",
-      "sessions": 124
+      "sessions": 127
     },
     {
       "channel": "Referral",
@@ -218,7 +218,7 @@
     },
     {
       "channel": "AI Assistant",
-      "sessions": 10
+      "sessions": 11
     },
     {
       "channel": "Unassigned",
