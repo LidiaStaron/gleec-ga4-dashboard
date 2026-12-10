@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-12-10T00:32:12.564313+00:00",
+  "updated_at": "2026-12-10T14:59:29.646707+00:00",
   "property_id": "247520483",
   "summary_last_7_days": {
-    "activeUsers": 331,
-    "sessions": 381,
-    "screenPageViews": 633
+    "activeUsers": 353,
+    "sessions": 409,
+    "screenPageViews": 677
   },
   "summary_last_28_days": {
-    "activeUsers": 902,
-    "sessions": 1168,
-    "screenPageViews": 2098
+    "activeUsers": 924,
+    "sessions": 1196,
+    "screenPageViews": 2142
   },
   "daily_trend_28_days": [
     {
@@ -122,66 +122,70 @@
     },
     {
       "date": "20261209",
-      "activeUsers": 64
+      "activeUsers": 65
+    },
+    {
+      "date": "20261210",
+      "activeUsers": 23
     }
   ],
   "top_pages_last_28_days": [
     {
       "page": "/",
-      "views": 456
+      "views": 463
     },
     {
       "page": "/btc-to-usdt",
-      "views": 269
+      "views": 273
     },
     {
       "page": "/signinapp",
-      "views": 155
+      "views": 161
     },
     {
       "page": "/account",
-      "views": 146
+      "views": 148
     },
     {
       "page": "/settings/know-your-customer",
-      "views": 122
+      "views": 127
     }
   ],
   "top_locations_last_28_days": [
     {
       "country": "United States",
       "city": "North Charleston",
-      "activeUsers": 95
+      "activeUsers": 97
     },
     {
       "country": "Iran",
       "city": "Tehran",
-      "activeUsers": 57
+      "activeUsers": 59
     },
     {
       "country": "United States",
       "city": "(not set)",
-      "activeUsers": 45
+      "activeUsers": 47
     },
     {
       "country": "Iran",
       "city": "(not set)",
-      "activeUsers": 28
+      "activeUsers": 41
+    },
+    {
+      "country": "Singapore",
+      "city": "Singapore",
+      "activeUsers": 26
+    },
+    {
+      "country": "Germany",
+      "city": "(not set)",
+      "activeUsers": 24
     },
     {
       "country": "Poland",
       "city": "(not set)",
       "activeUsers": 24
-    },
-    {
-      "country": "Germany",
-      "city": "(not set)",
-      "activeUsers": 23
-    },
-    {
-      "country": "Singapore",
-      "city": "Singapore",
-      "activeUsers": 23
     },
     {
       "country": "United States",
@@ -192,11 +196,11 @@
   "device_breakdown_last_28_days": [
     {
       "device": "desktop",
-      "sessions": 976
+      "sessions": 996
     },
     {
       "device": "mobile",
-      "sessions": 199
+      "sessions": 207
     },
     {
       "device": "tablet",
@@ -206,15 +210,15 @@
   "traffic_sources_last_28_days": [
     {
       "channel": "Direct",
-      "sessions": 957
+      "sessions": 983
     },
     {
       "channel": "Organic Search",
-      "sessions": 112
+      "sessions": 114
     },
     {
       "channel": "Referral",
-      "sessions": 81
+      "sessions": 82
     },
     {
       "channel": "AI Assistant",
@@ -222,7 +226,7 @@
     },
     {
       "channel": "Unassigned",
-      "sessions": 5
+      "sessions": 8
     },
     {
       "channel": "Organic Social",
