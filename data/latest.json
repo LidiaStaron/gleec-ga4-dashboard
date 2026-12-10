@@ -1,21 +1,17 @@
 {
-  "updated_at": "2026-12-09T09:21:37.945014+00:00",
+  "updated_at": "2026-12-10T00:32:12.564313+00:00",
   "property_id": "247520483",
   "summary_last_7_days": {
-    "activeUsers": 315,
-    "sessions": 370,
-    "screenPageViews": 627
+    "activeUsers": 331,
+    "sessions": 381,
+    "screenPageViews": 633
   },
   "summary_last_28_days": {
-    "activeUsers": 888,
-    "sessions": 1161,
-    "screenPageViews": 2094
+    "activeUsers": 902,
+    "sessions": 1168,
+    "screenPageViews": 2098
   },
   "daily_trend_28_days": [
-    {
-      "date": "20261111",
-      "activeUsers": 37
-    },
     {
       "date": "20261112",
       "activeUsers": 38
@@ -126,29 +122,29 @@
     },
     {
       "date": "20261209",
-      "activeUsers": 15
+      "activeUsers": 64
     }
   ],
   "top_pages_last_28_days": [
     {
       "page": "/",
-      "views": 470
+      "views": 456
     },
     {
       "page": "/btc-to-usdt",
-      "views": 277
+      "views": 269
     },
     {
       "page": "/signinapp",
-      "views": 157
+      "views": 155
     },
     {
       "page": "/account",
-      "views": 148
+      "views": 146
     },
     {
       "page": "/settings/know-your-customer",
-      "views": 90
+      "views": 122
     }
   ],
   "top_locations_last_28_days": [
@@ -160,16 +156,21 @@
     {
       "country": "Iran",
       "city": "Tehran",
-      "activeUsers": 45
+      "activeUsers": 57
     },
     {
       "country": "United States",
       "city": "(not set)",
-      "activeUsers": 40
+      "activeUsers": 45
     },
     {
-      "country": "Singapore",
-      "city": "Singapore",
+      "country": "Iran",
+      "city": "(not set)",
+      "activeUsers": 28
+    },
+    {
+      "country": "Poland",
+      "city": "(not set)",
       "activeUsers": 24
     },
     {
@@ -178,29 +179,24 @@
       "activeUsers": 23
     },
     {
-      "country": "Poland",
-      "city": "",
+      "country": "Singapore",
+      "city": "Singapore",
       "activeUsers": 23
     },
     {
       "country": "United States",
       "city": "Ashburn",
       "activeUsers": 21
-    },
-    {
-      "country": "United Kingdom",
-      "city": "London",
-      "activeUsers": 20
     }
   ],
   "device_breakdown_last_28_days": [
     {
       "device": "desktop",
-      "sessions": 957
+      "sessions": 976
     },
     {
       "device": "mobile",
-      "sessions": 210
+      "sessions": 199
     },
     {
       "device": "tablet",
@@ -210,11 +206,11 @@
   "traffic_sources_last_28_days": [
     {
       "channel": "Direct",
-      "sessions": 943
+      "sessions": 957
     },
     {
       "channel": "Organic Search",
-      "sessions": 118
+      "sessions": 112
     },
     {
       "channel": "Referral",
