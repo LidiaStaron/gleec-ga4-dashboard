@@ -1,21 +1,17 @@
 {
-  "updated_at": "2026-12-10T14:59:29.646707+00:00",
+  "updated_at": "2026-12-11T07:31:59.994659+00:00",
   "property_id": "247520483",
   "summary_last_7_days": {
-    "activeUsers": 353,
-    "sessions": 409,
-    "screenPageViews": 677
+    "activeUsers": 359,
+    "sessions": 407,
+    "screenPageViews": 658
   },
   "summary_last_28_days": {
-    "activeUsers": 924,
-    "sessions": 1196,
-    "screenPageViews": 2142
+    "activeUsers": 929,
+    "sessions": 1188,
+    "screenPageViews": 2129
   },
   "daily_trend_28_days": [
-    {
-      "date": "20261112",
-      "activeUsers": 38
-    },
     {
       "date": "20261113",
       "activeUsers": 28
@@ -126,41 +122,45 @@
     },
     {
       "date": "20261210",
-      "activeUsers": 23
+      "activeUsers": 49
+    },
+    {
+      "date": "20261211",
+      "activeUsers": 14
     }
   ],
   "top_pages_last_28_days": [
     {
       "page": "/",
-      "views": 463
+      "views": 457
     },
     {
       "page": "/btc-to-usdt",
-      "views": 273
+      "views": 269
     },
     {
       "page": "/signinapp",
-      "views": 161
+      "views": 158
     },
     {
       "page": "/account",
-      "views": 148
+      "views": 144
     },
     {
       "page": "/settings/know-your-customer",
-      "views": 127
+      "views": 140
     }
   ],
   "top_locations_last_28_days": [
     {
       "country": "United States",
       "city": "North Charleston",
-      "activeUsers": 97
+      "activeUsers": 93
     },
     {
       "country": "Iran",
       "city": "Tehran",
-      "activeUsers": 59
+      "activeUsers": 65
     },
     {
       "country": "United States",
@@ -178,11 +178,6 @@
       "activeUsers": 26
     },
     {
-      "country": "Germany",
-      "city": "(not set)",
-      "activeUsers": 24
-    },
-    {
       "country": "Poland",
       "city": "(not set)",
       "activeUsers": 24
@@ -191,16 +186,21 @@
       "country": "United States",
       "city": "Ashburn",
       "activeUsers": 21
+    },
+    {
+      "country": "United Kingdom",
+      "city": "London",
+      "activeUsers": 20
     }
   ],
   "device_breakdown_last_28_days": [
     {
       "device": "desktop",
-      "sessions": 996
+      "sessions": 982
     },
     {
       "device": "mobile",
-      "sessions": 207
+      "sessions": 213
     },
     {
       "device": "tablet",
@@ -210,15 +210,15 @@
   "traffic_sources_last_28_days": [
     {
       "channel": "Direct",
-      "sessions": 983
+      "sessions": 977
     },
     {
       "channel": "Organic Search",
-      "sessions": 114
+      "sessions": 113
     },
     {
       "channel": "Referral",
-      "sessions": 82
+      "sessions": 80
     },
     {
       "channel": "AI Assistant",
