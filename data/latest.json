@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-12-17T02:58:21.805988+00:00",
+  "updated_at": "2026-12-17T09:26:39.461560+00:00",
   "property_id": "247520483",
   "summary_last_7_days": {
-    "activeUsers": 241,
-    "sessions": 278,
-    "screenPageViews": 507
+    "activeUsers": 249,
+    "sessions": 289,
+    "screenPageViews": 526
   },
   "summary_last_28_days": {
-    "activeUsers": 971,
-    "sessions": 1227,
-    "screenPageViews": 2174
+    "activeUsers": 979,
+    "sessions": 1238,
+    "screenPageViews": 2193
   },
   "daily_trend_28_days": [
     {
@@ -126,17 +126,17 @@
     },
     {
       "date": "20261217",
-      "activeUsers": 1
+      "activeUsers": 11
     }
   ],
   "top_pages_last_28_days": [
     {
       "page": "/",
-      "views": 433
+      "views": 440
     },
     {
       "page": "/btc-to-usdt",
-      "views": 261
+      "views": 264
     },
     {
       "page": "/settings/know-your-customer",
@@ -180,7 +180,7 @@
     {
       "country": "Singapore",
       "city": "Singapore",
-      "activeUsers": 25
+      "activeUsers": 26
     },
     {
       "country": "Poland",
@@ -196,11 +196,11 @@
   "device_breakdown_last_28_days": [
     {
       "device": "desktop",
-      "sessions": 991
+      "sessions": 999
     },
     {
       "device": "mobile",
-      "sessions": 235
+      "sessions": 238
     },
     {
       "device": "tablet",
@@ -210,11 +210,11 @@
   "traffic_sources_last_28_days": [
     {
       "channel": "Direct",
-      "sessions": 1022
+      "sessions": 1031
     },
     {
       "channel": "Organic Search",
-      "sessions": 117
+      "sessions": 118
     },
     {
       "channel": "Referral",
@@ -226,7 +226,7 @@
     },
     {
       "channel": "Unassigned",
-      "sessions": 7
+      "sessions": 8
     },
     {
       "channel": "Organic Social",
