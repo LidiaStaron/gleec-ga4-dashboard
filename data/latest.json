@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-12-17T16:14:24.973966+00:00",
+  "updated_at": "2026-12-17T20:55:06.189103+00:00",
   "property_id": "247520483",
   "summary_last_7_days": {
-    "activeUsers": 264,
-    "sessions": 307,
-    "screenPageViews": 552
+    "activeUsers": 268,
+    "sessions": 311,
+    "screenPageViews": 562
   },
   "summary_last_28_days": {
-    "activeUsers": 993,
-    "sessions": 1256,
-    "screenPageViews": 2219
+    "activeUsers": 997,
+    "sessions": 1260,
+    "screenPageViews": 2229
   },
   "daily_trend_28_days": [
     {
@@ -126,17 +126,17 @@
     },
     {
       "date": "20261217",
-      "activeUsers": 27
+      "activeUsers": 31
     }
   ],
   "top_pages_last_28_days": [
     {
       "page": "/",
-      "views": 442
+      "views": 443
     },
     {
       "page": "/btc-to-usdt",
-      "views": 265
+      "views": 267
     },
     {
       "page": "/settings/know-your-customer",
@@ -144,7 +144,7 @@
     },
     {
       "page": "/account",
-      "views": 148
+      "views": 151
     },
     {
       "page": "/signinapp",
@@ -155,7 +155,7 @@
     {
       "country": "United States",
       "city": "North Charleston",
-      "activeUsers": 110
+      "activeUsers": 111
     },
     {
       "country": "Iran",
@@ -196,11 +196,11 @@
   "device_breakdown_last_28_days": [
     {
       "device": "desktop",
-      "sessions": 1012
+      "sessions": 1015
     },
     {
       "device": "mobile",
-      "sessions": 243
+      "sessions": 244
     },
     {
       "device": "tablet",
@@ -210,7 +210,7 @@
   "traffic_sources_last_28_days": [
     {
       "channel": "Direct",
-      "sessions": 1050
+      "sessions": 1053
     },
     {
       "channel": "Organic Search",
@@ -222,7 +222,7 @@
     },
     {
       "channel": "AI Assistant",
-      "sessions": 13
+      "sessions": 14
     },
     {
       "channel": "Unassigned",
