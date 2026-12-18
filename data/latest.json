@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-12-18T06:10:14.965592+00:00",
+  "updated_at": "2026-12-18T13:35:55.237594+00:00",
   "property_id": "247520483",
   "summary_last_7_days": {
-    "activeUsers": 223,
-    "sessions": 266,
-    "screenPageViews": 486
+    "activeUsers": 229,
+    "sessions": 276,
+    "screenPageViews": 527
   },
   "summary_last_28_days": {
-    "activeUsers": 979,
-    "sessions": 1244,
-    "screenPageViews": 2188
+    "activeUsers": 983,
+    "sessions": 1254,
+    "screenPageViews": 2229
   },
   "daily_trend_28_days": [
     {
@@ -126,29 +126,29 @@
     },
     {
       "date": "20261218",
-      "activeUsers": 1
+      "activeUsers": 10
     }
   ],
   "top_pages_last_28_days": [
     {
       "page": "/",
-      "views": 435
+      "views": 441
     },
     {
       "page": "/btc-to-usdt",
-      "views": 266
+      "views": 277
     },
     {
       "page": "/settings/know-your-customer",
-      "views": 182
+      "views": 184
     },
     {
       "page": "/account",
-      "views": 146
+      "views": 148
     },
     {
       "page": "/signinapp",
-      "views": 130
+      "views": 133
     }
   ],
   "top_locations_last_28_days": [
@@ -170,12 +170,12 @@
     {
       "country": "Germany",
       "city": "(not set)",
-      "activeUsers": 53
+      "activeUsers": 59
     },
     {
       "country": "United States",
       "city": "(not set)",
-      "activeUsers": 47
+      "activeUsers": 48
     },
     {
       "country": "Singapore",
@@ -196,11 +196,11 @@
   "device_breakdown_last_28_days": [
     {
       "device": "desktop",
-      "sessions": 999
+      "sessions": 1008
     },
     {
       "device": "mobile",
-      "sessions": 243
+      "sessions": 245
     },
     {
       "device": "tablet",
@@ -210,7 +210,7 @@
   "traffic_sources_last_28_days": [
     {
       "channel": "Direct",
-      "sessions": 1038
+      "sessions": 1044
     },
     {
       "channel": "Organic Search",
@@ -218,7 +218,7 @@
     },
     {
       "channel": "Referral",
-      "sessions": 64
+      "sessions": 68
     },
     {
       "channel": "AI Assistant",
@@ -226,7 +226,7 @@
     },
     {
       "channel": "Unassigned",
-      "sessions": 6
+      "sessions": 5
     },
     {
       "channel": "Organic Social",
