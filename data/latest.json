@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-12-19T13:48:06.395503+00:00",
+  "updated_at": "2026-12-19T18:03:03.724623+00:00",
   "property_id": "247520483",
   "summary_last_7_days": {
     "activeUsers": 192,
-    "sessions": 238,
-    "screenPageViews": 456
+    "sessions": 239,
+    "screenPageViews": 458
   },
   "summary_last_28_days": {
     "activeUsers": 986,
-    "sessions": 1256,
-    "screenPageViews": 2224
+    "sessions": 1257,
+    "screenPageViews": 2226
   },
   "daily_trend_28_days": [
     {
@@ -126,7 +126,7 @@
     },
     {
       "date": "20261219",
-      "activeUsers": 15
+      "activeUsers": 16
     }
   ],
   "top_pages_last_28_days": [
@@ -196,7 +196,7 @@
   "device_breakdown_last_28_days": [
     {
       "device": "desktop",
-      "sessions": 1009
+      "sessions": 1010
     },
     {
       "device": "mobile",
@@ -210,7 +210,7 @@
   "traffic_sources_last_28_days": [
     {
       "channel": "Direct",
-      "sessions": 1045
+      "sessions": 1046
     },
     {
       "channel": "Organic Search",
