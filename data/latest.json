@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-12-22T13:24:24.921333+00:00",
+  "updated_at": "2026-12-22T20:09:36.094042+00:00",
   "property_id": "247520483",
   "summary_last_7_days": {
-    "activeUsers": 191,
-    "sessions": 247,
-    "screenPageViews": 473
+    "activeUsers": 208,
+    "sessions": 270,
+    "screenPageViews": 534
   },
   "summary_last_28_days": {
-    "activeUsers": 955,
-    "sessions": 1215,
-    "screenPageViews": 2160
+    "activeUsers": 971,
+    "sessions": 1238,
+    "screenPageViews": 2221
   },
   "daily_trend_28_days": [
     {
@@ -126,17 +126,17 @@
     },
     {
       "date": "20261222",
-      "activeUsers": 12
+      "activeUsers": 32
     }
   ],
   "top_pages_last_28_days": [
     {
       "page": "/",
-      "views": 433
+      "views": 438
     },
     {
       "page": "/btc-to-usdt",
-      "views": 262
+      "views": 267
     },
     {
       "page": "/settings/know-your-customer",
@@ -144,23 +144,23 @@
     },
     {
       "page": "/account",
-      "views": 128
+      "views": 132
     },
     {
       "page": "/signinapp",
-      "views": 116
+      "views": 123
     }
   ],
   "top_locations_last_28_days": [
     {
       "country": "United States",
       "city": "North Charleston",
-      "activeUsers": 116
+      "activeUsers": 125
     },
     {
       "country": "Iran",
       "city": "Tehran",
-      "activeUsers": 74
+      "activeUsers": 75
     },
     {
       "country": "Iran",
@@ -196,11 +196,11 @@
   "device_breakdown_last_28_days": [
     {
       "device": "desktop",
-      "sessions": 974
+      "sessions": 994
     },
     {
       "device": "mobile",
-      "sessions": 233
+      "sessions": 236
     },
     {
       "device": "tablet",
@@ -210,15 +210,15 @@
   "traffic_sources_last_28_days": [
     {
       "channel": "Direct",
-      "sessions": 1017
+      "sessions": 1033
     },
     {
       "channel": "Organic Search",
-      "sessions": 109
+      "sessions": 112
     },
     {
       "channel": "Referral",
-      "sessions": 64
+      "sessions": 68
     },
     {
       "channel": "AI Assistant",
