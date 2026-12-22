@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-12-22T05:21:55.883931+00:00",
+  "updated_at": "2026-12-22T13:24:24.921333+00:00",
   "property_id": "247520483",
   "summary_last_7_days": {
-    "activeUsers": 185,
-    "sessions": 234,
-    "screenPageViews": 452
+    "activeUsers": 191,
+    "sessions": 247,
+    "screenPageViews": 473
   },
   "summary_last_28_days": {
-    "activeUsers": 949,
-    "sessions": 1201,
-    "screenPageViews": 2139
+    "activeUsers": 955,
+    "sessions": 1215,
+    "screenPageViews": 2160
   },
   "daily_trend_28_days": [
     {
@@ -126,17 +126,17 @@
     },
     {
       "date": "20261222",
-      "activeUsers": 4
+      "activeUsers": 12
     }
   ],
   "top_pages_last_28_days": [
     {
       "page": "/",
-      "views": 431
+      "views": 433
     },
     {
       "page": "/btc-to-usdt",
-      "views": 261
+      "views": 262
     },
     {
       "page": "/settings/know-your-customer",
@@ -148,14 +148,14 @@
     },
     {
       "page": "/signinapp",
-      "views": 115
+      "views": 116
     }
   ],
   "top_locations_last_28_days": [
     {
       "country": "United States",
       "city": "North Charleston",
-      "activeUsers": 114
+      "activeUsers": 116
     },
     {
       "country": "Iran",
@@ -196,7 +196,7 @@
   "device_breakdown_last_28_days": [
     {
       "device": "desktop",
-      "sessions": 962
+      "sessions": 974
     },
     {
       "device": "mobile",
@@ -204,17 +204,17 @@
     },
     {
       "device": "tablet",
-      "sessions": 7
+      "sessions": 8
     }
   ],
   "traffic_sources_last_28_days": [
     {
       "channel": "Direct",
-      "sessions": 1007
+      "sessions": 1017
     },
     {
       "channel": "Organic Search",
-      "sessions": 106
+      "sessions": 109
     },
     {
       "channel": "Referral",
@@ -225,12 +225,12 @@
       "sessions": 14
     },
     {
-      "channel": "Unassigned",
-      "sessions": 7
-    },
-    {
       "channel": "Organic Social",
       "sessions": 6
+    },
+    {
+      "channel": "Unassigned",
+      "sessions": 4
     }
   ]
 }
