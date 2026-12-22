@@ -1,21 +1,17 @@
 {
-  "updated_at": "2026-12-21T23:25:34.454082+00:00",
+  "updated_at": "2026-12-22T05:21:55.883931+00:00",
   "property_id": "247520483",
   "summary_last_7_days": {
-    "activeUsers": 200,
-    "sessions": 249,
-    "screenPageViews": 469
+    "activeUsers": 185,
+    "sessions": 234,
+    "screenPageViews": 452
   },
   "summary_last_28_days": {
-    "activeUsers": 986,
-    "sessions": 1248,
-    "screenPageViews": 2209
+    "activeUsers": 949,
+    "sessions": 1201,
+    "screenPageViews": 2139
   },
   "daily_trend_28_days": [
-    {
-      "date": "20261123",
-      "activeUsers": 43
-    },
     {
       "date": "20261124",
       "activeUsers": 32
@@ -127,16 +123,20 @@
     {
       "date": "20261221",
       "activeUsers": 25
+    },
+    {
+      "date": "20261222",
+      "activeUsers": 4
     }
   ],
   "top_pages_last_28_days": [
     {
       "page": "/",
-      "views": 447
+      "views": 431
     },
     {
       "page": "/btc-to-usdt",
-      "views": 269
+      "views": 261
     },
     {
       "page": "/settings/know-your-customer",
@@ -144,18 +144,18 @@
     },
     {
       "page": "/account",
-      "views": 133
+      "views": 128
     },
     {
       "page": "/signinapp",
-      "views": 119
+      "views": 115
     }
   ],
   "top_locations_last_28_days": [
     {
       "country": "United States",
       "city": "North Charleston",
-      "activeUsers": 116
+      "activeUsers": 114
     },
     {
       "country": "Iran",
@@ -175,7 +175,7 @@
     {
       "country": "United States",
       "city": "(not set)",
-      "activeUsers": 46
+      "activeUsers": 39
     },
     {
       "country": "Singapore",
@@ -183,24 +183,24 @@
       "activeUsers": 24
     },
     {
-      "country": "United States",
-      "city": "Ashburn",
-      "activeUsers": 24
-    },
-    {
       "country": "Poland",
       "city": "(not set)",
       "activeUsers": 23
+    },
+    {
+      "country": "United States",
+      "city": "Ashburn",
+      "activeUsers": 22
     }
   ],
   "device_breakdown_last_28_days": [
     {
       "device": "desktop",
-      "sessions": 1004
+      "sessions": 962
     },
     {
       "device": "mobile",
-      "sessions": 237
+      "sessions": 233
     },
     {
       "device": "tablet",
@@ -210,26 +210,26 @@
   "traffic_sources_last_28_days": [
     {
       "channel": "Direct",
-      "sessions": 1039
+      "sessions": 1007
     },
     {
       "channel": "Organic Search",
-      "sessions": 118
+      "sessions": 106
     },
     {
       "channel": "Referral",
-      "sessions": 66
+      "sessions": 64
     },
     {
       "channel": "AI Assistant",
-      "sessions": 15
-    },
-    {
-      "channel": "Organic Social",
-      "sessions": 6
+      "sessions": 14
     },
     {
       "channel": "Unassigned",
+      "sessions": 7
+    },
+    {
+      "channel": "Organic Social",
       "sessions": 6
     }
   ]
