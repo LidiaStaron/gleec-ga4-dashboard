@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-12-23T06:57:56.929165+00:00",
+  "updated_at": "2026-12-23T14:42:26.682232+00:00",
   "property_id": "247520483",
   "summary_last_7_days": {
-    "activeUsers": 225,
-    "sessions": 282,
-    "screenPageViews": 560
+    "activeUsers": 229,
+    "sessions": 289,
+    "screenPageViews": 586
   },
   "summary_last_28_days": {
-    "activeUsers": 973,
-    "sessions": 1232,
-    "screenPageViews": 2226
+    "activeUsers": 977,
+    "sessions": 1239,
+    "screenPageViews": 2252
   },
   "daily_trend_28_days": [
     {
@@ -126,7 +126,7 @@
     },
     {
       "date": "20261223",
-      "activeUsers": 10
+      "activeUsers": 16
     }
   ],
   "top_pages_last_28_days": [
@@ -136,31 +136,31 @@
     },
     {
       "page": "/btc-to-usdt",
-      "views": 275
+      "views": 278
     },
     {
       "page": "/settings/know-your-customer",
-      "views": 183
+      "views": 184
     },
     {
       "page": "/account",
-      "views": 129
+      "views": 137
     },
     {
       "page": "/signinapp",
-      "views": 124
+      "views": 126
     }
   ],
   "top_locations_last_28_days": [
     {
       "country": "United States",
       "city": "North Charleston",
-      "activeUsers": 125
+      "activeUsers": 128
     },
     {
       "country": "Iran",
       "city": "Tehran",
-      "activeUsers": 75
+      "activeUsers": 76
     },
     {
       "country": "Iran",
@@ -196,11 +196,11 @@
   "device_breakdown_last_28_days": [
     {
       "device": "desktop",
-      "sessions": 993
+      "sessions": 998
     },
     {
       "device": "mobile",
-      "sessions": 230
+      "sessions": 232
     },
     {
       "device": "tablet",
@@ -210,7 +210,7 @@
   "traffic_sources_last_28_days": [
     {
       "channel": "Direct",
-      "sessions": 1029
+      "sessions": 1034
     },
     {
       "channel": "Organic Search",
@@ -222,15 +222,15 @@
     },
     {
       "channel": "AI Assistant",
-      "sessions": 17
-    },
-    {
-      "channel": "Unassigned",
-      "sessions": 7
+      "sessions": 19
     },
     {
       "channel": "Organic Social",
       "sessions": 6
+    },
+    {
+      "channel": "Unassigned",
+      "sessions": 5
     }
   ]
 }
