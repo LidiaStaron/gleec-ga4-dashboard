@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-12-24T01:06:37.228803+00:00",
+  "updated_at": "2026-12-24T08:14:25.297194+00:00",
   "property_id": "247520483",
   "summary_last_7_days": {
-    "activeUsers": 192,
-    "sessions": 249,
-    "screenPageViews": 521
+    "activeUsers": 197,
+    "sessions": 254,
+    "screenPageViews": 526
   },
   "summary_last_28_days": {
-    "activeUsers": 903,
-    "sessions": 1151,
-    "screenPageViews": 2106
+    "activeUsers": 907,
+    "sessions": 1156,
+    "screenPageViews": 2111
   },
   "daily_trend_28_days": [
     {
@@ -123,16 +123,20 @@
     {
       "date": "20261223",
       "activeUsers": 21
+    },
+    {
+      "date": "20261224",
+      "activeUsers": 5
     }
   ],
   "top_pages_last_28_days": [
     {
       "page": "/",
-      "views": 356
+      "views": 358
     },
     {
       "page": "/btc-to-usdt",
-      "views": 262
+      "views": 263
     },
     {
       "page": "/settings/know-your-customer",
@@ -192,7 +196,7 @@
   "device_breakdown_last_28_days": [
     {
       "device": "desktop",
-      "sessions": 914
+      "sessions": 919
     },
     {
       "device": "mobile",
@@ -206,7 +210,7 @@
   "traffic_sources_last_28_days": [
     {
       "channel": "Direct",
-      "sessions": 953
+      "sessions": 956
     },
     {
       "channel": "Organic Search",
@@ -214,7 +218,7 @@
     },
     {
       "channel": "Referral",
-      "sessions": 63
+      "sessions": 65
     },
     {
       "channel": "AI Assistant",
