@@ -1,13 +1,5 @@
 [
   {
-    "updated_at": "2026-09-01T20:27:51.974066+00:00",
-    "summary": {
-      "activeUsers": 127,
-      "sessions": 252,
-      "screenPageViews": 709
-    }
-  },
-  {
     "updated_at": "2026-09-01T22:57:46.893684+00:00",
     "summary": {
       "activeUsers": 128,
@@ -3997,6 +3989,14 @@
       "activeUsers": 197,
       "sessions": 245,
       "screenPageViews": 472
+    }
+  },
+  {
+    "updated_at": "2026-12-26T15:30:03.197739+00:00",
+    "summary": {
+      "activeUsers": 200,
+      "sessions": 251,
+      "screenPageViews": 486
     }
   }
 ]
