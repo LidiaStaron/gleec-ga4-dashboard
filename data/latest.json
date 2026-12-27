@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-12-27T17:45:00.479770+00:00",
+  "updated_at": "2026-12-27T21:50:44.405186+00:00",
   "property_id": "247520483",
   "summary_last_7_days": {
-    "activeUsers": 189,
-    "sessions": 242,
-    "screenPageViews": 445
+    "activeUsers": 231,
+    "sessions": 285,
+    "screenPageViews": 510
   },
   "summary_last_28_days": {
-    "activeUsers": 900,
-    "sessions": 1144,
-    "screenPageViews": 2033
+    "activeUsers": 942,
+    "sessions": 1187,
+    "screenPageViews": 2098
   },
   "daily_trend_28_days": [
     {
@@ -126,17 +126,17 @@
     },
     {
       "date": "20261227",
-      "activeUsers": 11
+      "activeUsers": 53
     }
   ],
   "top_pages_last_28_days": [
     {
       "page": "/",
-      "views": 356
+      "views": 397
     },
     {
       "page": "/btc-to-usdt",
-      "views": 248
+      "views": 249
     },
     {
       "page": "/settings/know-your-customer",
@@ -144,7 +144,7 @@
     },
     {
       "page": "/signinapp",
-      "views": 109
+      "views": 127
     },
     {
       "page": "/account",
@@ -173,6 +173,11 @@
       "activeUsers": 62
     },
     {
+      "country": "Singapore",
+      "city": "",
+      "activeUsers": 39
+    },
+    {
       "country": "United States",
       "city": "(not set)",
       "activeUsers": 35
@@ -186,21 +191,16 @@
       "country": "Singapore",
       "city": "Singapore",
       "activeUsers": 23
-    },
-    {
-      "country": "United States",
-      "city": "Ashburn",
-      "activeUsers": 22
     }
   ],
   "device_breakdown_last_28_days": [
     {
       "device": "desktop",
-      "sessions": 889
+      "sessions": 931
     },
     {
       "device": "mobile",
-      "sessions": 243
+      "sessions": 244
     },
     {
       "device": "tablet",
@@ -210,7 +210,7 @@
   "traffic_sources_last_28_days": [
     {
       "channel": "Direct",
-      "sessions": 942
+      "sessions": 986
     },
     {
       "channel": "Organic Search",
@@ -230,7 +230,7 @@
     },
     {
       "channel": "Unassigned",
-      "sessions": 3
+      "sessions": 4
     }
   ]
 }
