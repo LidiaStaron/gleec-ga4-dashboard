@@ -1,21 +1,17 @@
 {
-  "updated_at": "2026-12-26T23:21:25.974310+00:00",
+  "updated_at": "2026-12-27T04:03:15.640355+00:00",
   "property_id": "247520483",
   "summary_last_7_days": {
-    "activeUsers": 203,
-    "sessions": 257,
-    "screenPageViews": 495
+    "activeUsers": 181,
+    "sessions": 230,
+    "screenPageViews": 426
   },
   "summary_last_28_days": {
-    "activeUsers": 914,
-    "sessions": 1158,
-    "screenPageViews": 2084
+    "activeUsers": 892,
+    "sessions": 1131,
+    "screenPageViews": 2014
   },
   "daily_trend_28_days": [
-    {
-      "date": "20261128",
-      "activeUsers": 27
-    },
     {
       "date": "20261129",
       "activeUsers": 30
@@ -127,40 +123,44 @@
     {
       "date": "20261226",
       "activeUsers": 10
+    },
+    {
+      "date": "20261227",
+      "activeUsers": 2
     }
   ],
   "top_pages_last_28_days": [
     {
       "page": "/",
-      "views": 362
+      "views": 351
     },
     {
       "page": "/btc-to-usdt",
-      "views": 256
+      "views": 245
     },
     {
       "page": "/settings/know-your-customer",
-      "views": 181
+      "views": 179
     },
     {
       "page": "/signinapp",
-      "views": 111
+      "views": 108
     },
     {
       "page": "/account",
-      "views": 104
+      "views": 97
     }
   ],
   "top_locations_last_28_days": [
     {
       "country": "United States",
       "city": "North Charleston",
-      "activeUsers": 129
+      "activeUsers": 122
     },
     {
       "country": "Iran",
       "city": "Tehran",
-      "activeUsers": 76
+      "activeUsers": 75
     },
     {
       "country": "Germany",
@@ -175,7 +175,7 @@
     {
       "country": "United States",
       "city": "(not set)",
-      "activeUsers": 35
+      "activeUsers": 34
     },
     {
       "country": "Poland",
@@ -196,11 +196,11 @@
   "device_breakdown_last_28_days": [
     {
       "device": "desktop",
-      "sessions": 905
+      "sessions": 882
     },
     {
       "device": "mobile",
-      "sessions": 242
+      "sessions": 238
     },
     {
       "device": "tablet",
@@ -210,15 +210,15 @@
   "traffic_sources_last_28_days": [
     {
       "channel": "Direct",
-      "sessions": 956
+      "sessions": 932
     },
     {
       "channel": "Organic Search",
-      "sessions": 107
+      "sessions": 105
     },
     {
       "channel": "Referral",
-      "sessions": 66
+      "sessions": 65
     },
     {
       "channel": "AI Assistant",
