@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-12-28T09:18:35.381867+00:00",
+  "updated_at": "2026-12-28T20:35:24.266575+00:00",
   "property_id": "247520483",
   "summary_last_7_days": {
-    "activeUsers": 224,
-    "sessions": 276,
-    "screenPageViews": 479
+    "activeUsers": 230,
+    "sessions": 285,
+    "screenPageViews": 492
   },
   "summary_last_28_days": {
-    "activeUsers": 937,
-    "sessions": 1178,
-    "screenPageViews": 2081
+    "activeUsers": 942,
+    "sessions": 1187,
+    "screenPageViews": 2094
   },
   "daily_trend_28_days": [
     {
@@ -126,17 +126,17 @@
     },
     {
       "date": "20261228",
-      "activeUsers": 19
+      "activeUsers": 27
     }
   ],
   "top_pages_last_28_days": [
     {
       "page": "/",
-      "views": 380
+      "views": 383
     },
     {
       "page": "/btc-to-usdt",
-      "views": 246
+      "views": 247
     },
     {
       "page": "/settings/know-your-customer",
@@ -144,11 +144,11 @@
     },
     {
       "page": "/signinapp",
-      "views": 127
+      "views": 128
     },
     {
       "page": "/account",
-      "views": 95
+      "views": 96
     }
   ],
   "top_locations_last_28_days": [
@@ -165,7 +165,7 @@
     {
       "country": "Germany",
       "city": "(not set)",
-      "activeUsers": 65
+      "activeUsers": 66
     },
     {
       "country": "Iran",
@@ -174,13 +174,13 @@
     },
     {
       "country": "Singapore",
-      "city": "",
-      "activeUsers": 54
+      "city": "(not set)",
+      "activeUsers": 40
     },
     {
       "country": "United States",
       "city": "(not set)",
-      "activeUsers": 34
+      "activeUsers": 35
     },
     {
       "country": "Poland",
@@ -196,11 +196,11 @@
   "device_breakdown_last_28_days": [
     {
       "device": "desktop",
-      "sessions": 919
+      "sessions": 926
     },
     {
       "device": "mobile",
-      "sessions": 247
+      "sessions": 249
     },
     {
       "device": "tablet",
@@ -210,7 +210,7 @@
   "traffic_sources_last_28_days": [
     {
       "channel": "Direct",
-      "sessions": 982
+      "sessions": 989
     },
     {
       "channel": "Organic Search",
@@ -218,11 +218,11 @@
     },
     {
       "channel": "Referral",
-      "sessions": 64
+      "sessions": 65
     },
     {
       "channel": "AI Assistant",
-      "sessions": 18
+      "sessions": 19
     },
     {
       "channel": "Unassigned",
