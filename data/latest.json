@@ -1,21 +1,17 @@
 {
-  "updated_at": "2026-12-27T21:50:44.405186+00:00",
+  "updated_at": "2026-12-28T01:55:35.056302+00:00",
   "property_id": "247520483",
   "summary_last_7_days": {
-    "activeUsers": 231,
-    "sessions": 285,
-    "screenPageViews": 510
+    "activeUsers": 206,
+    "sessions": 255,
+    "screenPageViews": 455
   },
   "summary_last_28_days": {
-    "activeUsers": 942,
-    "sessions": 1187,
-    "screenPageViews": 2098
+    "activeUsers": 920,
+    "sessions": 1157,
+    "screenPageViews": 2057
   },
   "daily_trend_28_days": [
-    {
-      "date": "20261129",
-      "activeUsers": 30
-    },
     {
       "date": "20261130",
       "activeUsers": 30
@@ -126,17 +122,17 @@
     },
     {
       "date": "20261227",
-      "activeUsers": 53
+      "activeUsers": 56
     }
   ],
   "top_pages_last_28_days": [
     {
       "page": "/",
-      "views": 397
+      "views": 378
     },
     {
       "page": "/btc-to-usdt",
-      "views": 249
+      "views": 246
     },
     {
       "page": "/settings/know-your-customer",
@@ -148,14 +144,14 @@
     },
     {
       "page": "/account",
-      "views": 98
+      "views": 95
     }
   ],
   "top_locations_last_28_days": [
     {
       "country": "United States",
       "city": "North Charleston",
-      "activeUsers": 122
+      "activeUsers": 120
     },
     {
       "country": "Iran",
@@ -180,7 +176,7 @@
     {
       "country": "United States",
       "city": "(not set)",
-      "activeUsers": 35
+      "activeUsers": 34
     },
     {
       "country": "Poland",
@@ -188,19 +184,19 @@
       "activeUsers": 23
     },
     {
-      "country": "Singapore",
-      "city": "Singapore",
-      "activeUsers": 23
+      "country": "United States",
+      "city": "Ashburn",
+      "activeUsers": 22
     }
   ],
   "device_breakdown_last_28_days": [
     {
       "device": "desktop",
-      "sessions": 931
+      "sessions": 902
     },
     {
       "device": "mobile",
-      "sessions": 244
+      "sessions": 243
     },
     {
       "device": "tablet",
@@ -210,23 +206,23 @@
   "traffic_sources_last_28_days": [
     {
       "channel": "Direct",
-      "sessions": 986
+      "sessions": 961
     },
     {
       "channel": "Organic Search",
-      "sessions": 107
+      "sessions": 106
     },
     {
       "channel": "Referral",
-      "sessions": 65
+      "sessions": 64
     },
     {
       "channel": "AI Assistant",
-      "sessions": 20
+      "sessions": 18
     },
     {
       "channel": "Organic Social",
-      "sessions": 6
+      "sessions": 5
     },
     {
       "channel": "Unassigned",
