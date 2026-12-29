@@ -1,21 +1,17 @@
 {
-  "updated_at": "2026-12-28T20:35:24.266575+00:00",
+  "updated_at": "2026-12-29T03:27:06.643752+00:00",
   "property_id": "247520483",
   "summary_last_7_days": {
-    "activeUsers": 230,
-    "sessions": 285,
-    "screenPageViews": 492
+    "activeUsers": 217,
+    "sessions": 268,
+    "screenPageViews": 468
   },
   "summary_last_28_days": {
-    "activeUsers": 942,
-    "sessions": 1187,
-    "screenPageViews": 2094
+    "activeUsers": 926,
+    "sessions": 1165,
+    "screenPageViews": 2057
   },
   "daily_trend_28_days": [
-    {
-      "date": "20261130",
-      "activeUsers": 30
-    },
     {
       "date": "20261201",
       "activeUsers": 26
@@ -126,17 +122,21 @@
     },
     {
       "date": "20261228",
-      "activeUsers": 27
+      "activeUsers": 35
+    },
+    {
+      "date": "20261229",
+      "activeUsers": 3
     }
   ],
   "top_pages_last_28_days": [
     {
       "page": "/",
-      "views": 383
+      "views": 379
     },
     {
       "page": "/btc-to-usdt",
-      "views": 247
+      "views": 243
     },
     {
       "page": "/settings/know-your-customer",
@@ -144,23 +144,23 @@
     },
     {
       "page": "/signinapp",
-      "views": 128
+      "views": 126
     },
     {
       "page": "/account",
-      "views": 96
+      "views": 94
     }
   ],
   "top_locations_last_28_days": [
     {
       "country": "United States",
       "city": "North Charleston",
-      "activeUsers": 120
+      "activeUsers": 114
     },
     {
       "country": "Iran",
       "city": "Tehran",
-      "activeUsers": 75
+      "activeUsers": 73
     },
     {
       "country": "Germany",
@@ -180,7 +180,7 @@
     {
       "country": "United States",
       "city": "(not set)",
-      "activeUsers": 35
+      "activeUsers": 32
     },
     {
       "country": "Poland",
@@ -190,17 +190,17 @@
     {
       "country": "United States",
       "city": "Ashburn",
-      "activeUsers": 22
+      "activeUsers": 21
     }
   ],
   "device_breakdown_last_28_days": [
     {
       "device": "desktop",
-      "sessions": 926
+      "sessions": 911
     },
     {
       "device": "mobile",
-      "sessions": 249
+      "sessions": 242
     },
     {
       "device": "tablet",
@@ -210,11 +210,11 @@
   "traffic_sources_last_28_days": [
     {
       "channel": "Direct",
-      "sessions": 989
+      "sessions": 968
     },
     {
       "channel": "Organic Search",
-      "sessions": 106
+      "sessions": 105
     },
     {
       "channel": "Referral",
