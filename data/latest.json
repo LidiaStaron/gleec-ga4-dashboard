@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-12-30T08:56:50.341946+00:00",
+  "updated_at": "2026-12-30T16:50:35.489077+00:00",
   "property_id": "247520483",
   "summary_last_7_days": {
-    "activeUsers": 191,
-    "sessions": 237,
-    "screenPageViews": 412
+    "activeUsers": 198,
+    "sessions": 246,
+    "screenPageViews": 439
   },
   "summary_last_28_days": {
-    "activeUsers": 931,
-    "sessions": 1163,
-    "screenPageViews": 2090
+    "activeUsers": 938,
+    "sessions": 1172,
+    "screenPageViews": 2117
   },
   "daily_trend_28_days": [
     {
@@ -126,36 +126,36 @@
     },
     {
       "date": "20261230",
-      "activeUsers": 4
+      "activeUsers": 12
     }
   ],
   "top_pages_last_28_days": [
     {
       "page": "/",
-      "views": 379
+      "views": 384
     },
     {
       "page": "/btc-to-usdt",
-      "views": 240
+      "views": 248
     },
     {
       "page": "/settings/know-your-customer",
-      "views": 194
+      "views": 195
     },
     {
       "page": "/signinapp",
-      "views": 125
+      "views": 126
     },
     {
       "page": "/account",
-      "views": 106
+      "views": 107
     }
   ],
   "top_locations_last_28_days": [
     {
       "country": "United States",
       "city": "North Charleston",
-      "activeUsers": 116
+      "activeUsers": 118
     },
     {
       "country": "Iran",
@@ -180,7 +180,7 @@
     {
       "country": "United States",
       "city": "(not set)",
-      "activeUsers": 31
+      "activeUsers": 32
     },
     {
       "country": "Poland",
@@ -196,11 +196,11 @@
   "device_breakdown_last_28_days": [
     {
       "device": "desktop",
-      "sessions": 906
+      "sessions": 912
     },
     {
       "device": "mobile",
-      "sessions": 246
+      "sessions": 248
     },
     {
       "device": "tablet",
@@ -210,11 +210,11 @@
   "traffic_sources_last_28_days": [
     {
       "channel": "Direct",
-      "sessions": 968
+      "sessions": 976
     },
     {
       "channel": "Organic Search",
-      "sessions": 105
+      "sessions": 107
     },
     {
       "channel": "Referral",
