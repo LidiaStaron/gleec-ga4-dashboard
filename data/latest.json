@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-12-31T03:22:56.030569+00:00",
+  "updated_at": "2026-12-31T11:53:27.759668+00:00",
   "property_id": "247520483",
   "summary_last_7_days": {
-    "activeUsers": 186,
-    "sessions": 230,
-    "screenPageViews": 387
+    "activeUsers": 198,
+    "sessions": 245,
+    "screenPageViews": 416
   },
   "summary_last_28_days": {
-    "activeUsers": 917,
-    "sessions": 1143,
-    "screenPageViews": 2048
+    "activeUsers": 929,
+    "sessions": 1158,
+    "screenPageViews": 2077
   },
   "daily_trend_28_days": [
     {
@@ -123,16 +123,20 @@
     {
       "date": "20261230",
       "activeUsers": 19
+    },
+    {
+      "date": "20261231",
+      "activeUsers": 15
     }
   ],
   "top_pages_last_28_days": [
     {
       "page": "/",
-      "views": 377
+      "views": 386
     },
     {
       "page": "/btc-to-usdt",
-      "views": 233
+      "views": 237
     },
     {
       "page": "/settings/know-your-customer",
@@ -140,11 +144,11 @@
     },
     {
       "page": "/signinapp",
-      "views": 123
+      "views": 124
     },
     {
       "page": "/account",
-      "views": 95
+      "views": 97
     }
   ],
   "top_locations_last_28_days": [
@@ -176,7 +180,7 @@
     {
       "country": "United States",
       "city": "(not set)",
-      "activeUsers": 32
+      "activeUsers": 35
     },
     {
       "country": "Poland",
@@ -186,17 +190,17 @@
     {
       "country": "United States",
       "city": "Ashburn",
-      "activeUsers": 21
+      "activeUsers": 22
     }
   ],
   "device_breakdown_last_28_days": [
     {
       "device": "desktop",
-      "sessions": 882
+      "sessions": 893
     },
     {
       "device": "mobile",
-      "sessions": 248
+      "sessions": 252
     },
     {
       "device": "tablet",
@@ -206,15 +210,15 @@
   "traffic_sources_last_28_days": [
     {
       "channel": "Direct",
-      "sessions": 949
+      "sessions": 963
     },
     {
       "channel": "Organic Search",
-      "sessions": 106
+      "sessions": 107
     },
     {
       "channel": "Referral",
-      "sessions": 60
+      "sessions": 61
     },
     {
       "channel": "AI Assistant",
