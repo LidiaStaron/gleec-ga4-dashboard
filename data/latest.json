@@ -1,21 +1,17 @@
 {
-  "updated_at": "2027-01-01T23:12:38.368820+00:00",
+  "updated_at": "2027-01-02T04:41:40.840990+00:00",
   "property_id": "247520483",
   "summary_last_7_days": {
-    "activeUsers": 240,
-    "sessions": 295,
-    "screenPageViews": 473
+    "activeUsers": 245,
+    "sessions": 292,
+    "screenPageViews": 547
   },
   "summary_last_28_days": {
-    "activeUsers": 963,
-    "sessions": 1188,
-    "screenPageViews": 2085
+    "activeUsers": 943,
+    "sessions": 1160,
+    "screenPageViews": 2116
   },
   "daily_trend_28_days": [
-    {
-      "date": "20261204",
-      "activeUsers": 57
-    },
     {
       "date": "20261205",
       "activeUsers": 25
@@ -126,17 +122,21 @@
     },
     {
       "date": "20270101",
-      "activeUsers": 17
+      "activeUsers": 19
+    },
+    {
+      "date": "20270102",
+      "activeUsers": 30
     }
   ],
   "top_pages_last_28_days": [
     {
       "page": "/",
-      "views": 391
+      "views": 404
     },
     {
       "page": "/btc-to-usdt",
-      "views": 240
+      "views": 234
     },
     {
       "page": "/settings/know-your-customer",
@@ -147,30 +147,30 @@
       "views": 118
     },
     {
-      "page": "/account",
-      "views": 94
+      "page": "/settings/general",
+      "views": 92
     }
   ],
   "top_locations_last_28_days": [
     {
       "country": "United States",
       "city": "North Charleston",
-      "activeUsers": 115
+      "activeUsers": 113
     },
     {
       "country": "Iran",
       "city": "Tehran",
-      "activeUsers": 73
-    },
-    {
-      "country": "Iran",
-      "city": "(not set)",
-      "activeUsers": 65
+      "activeUsers": 58
     },
     {
       "country": "Germany",
       "city": "(not set)",
-      "activeUsers": 58
+      "activeUsers": 55
+    },
+    {
+      "country": "Iran",
+      "city": "(not set)",
+      "activeUsers": 55
     },
     {
       "country": "Singapore",
@@ -180,12 +180,12 @@
     {
       "country": "United States",
       "city": "(not set)",
-      "activeUsers": 53
+      "activeUsers": 52
     },
     {
       "country": "United States",
       "city": "Ashburn",
-      "activeUsers": 25
+      "activeUsers": 24
     },
     {
       "country": "Poland",
@@ -196,11 +196,11 @@
   "device_breakdown_last_28_days": [
     {
       "device": "desktop",
-      "sessions": 931
+      "sessions": 907
     },
     {
       "device": "mobile",
-      "sessions": 244
+      "sessions": 240
     },
     {
       "device": "tablet",
@@ -210,27 +210,27 @@
   "traffic_sources_last_28_days": [
     {
       "channel": "Direct",
-      "sessions": 996
+      "sessions": 976
     },
     {
       "channel": "Organic Search",
-      "sessions": 105
+      "sessions": 98
     },
     {
       "channel": "Referral",
-      "sessions": 61
+      "sessions": 59
     },
     {
       "channel": "AI Assistant",
       "sessions": 19
     },
     {
-      "channel": "Organic Social",
-      "sessions": 5
+      "channel": "Unassigned",
+      "sessions": 8
     },
     {
-      "channel": "Unassigned",
-      "sessions": 4
+      "channel": "Organic Social",
+      "sessions": 5
     }
   ]
 }
